@@ -1,0 +1,104 @@
+{
+  "name": "openred",
+  "version": "0.2.0",
+  "description": "Fast, zero-dependency PII redaction for AI pipelines",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./middleware/express": {
+      "import": {
+        "types": "./dist/middleware/express.d.ts",
+        "default": "./dist/middleware/express.js"
+      },
+      "require": {
+        "types": "./dist/middleware/express.d.cts",
+        "default": "./dist/middleware/express.cjs"
+      }
+    },
+    "./middleware/fastify": {
+      "import": {
+        "types": "./dist/middleware/fastify.d.ts",
+        "default": "./dist/middleware/fastify.js"
+      },
+      "require": {
+        "types": "./dist/middleware/fastify.d.cts",
+        "default": "./dist/middleware/fastify.cjs"
+      }
+    },
+    "./integrations/openai": {
+      "import": {
+        "types": "./dist/integrations/openai.d.ts",
+        "default": "./dist/integrations/openai.js"
+      },
+      "require": {
+        "types": "./dist/integrations/openai.d.cts",
+        "default": "./dist/integrations/openai.cjs"
+      }
+    },
+    "./integrations/anthropic": {
+      "import": {
+        "types": "./dist/integrations/anthropic.d.ts",
+        "default": "./dist/integrations/anthropic.js"
+      },
+      "require": {
+        "types": "./dist/integrations/anthropic.d.cts",
+        "default": "./dist/integrations/anthropic.cjs"
+      }
+    },
+    "./integrations/langchain": {
+      "import": {
+        "types": "./dist/integrations/langchain.d.ts",
+        "default": "./dist/integrations/langchain.js"
+      },
+      "require": {
+        "types": "./dist/integrations/langchain.d.cts",
+        "default": "./dist/integrations/langchain.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "bench": "tsx benchmarks/performance.ts",
+    "bench:accuracy": "tsx benchmarks/accuracy.ts"
+  },
+  "keywords": [
+    "pii",
+    "redaction",
+    "privacy",
+    "ai",
+    "llm",
+    "data-protection",
+    "gdpr",
+    "ccpa",
+    "openai",
+    "anthropic",
+    "langchain",
+    "middleware"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "tsup": "^8.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}
