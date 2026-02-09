@@ -93,6 +93,14 @@
     "langchain",
     "middleware"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ErnestCodes/openred.git"
+  },
+  "homepage": "https://github.com/ErnestCodes/openred#readme",
+  "bugs": {
+    "url": "https://github.com/ErnestCodes/openred/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^25.2.1",
